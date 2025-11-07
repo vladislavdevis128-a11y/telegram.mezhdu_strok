@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Переадресация...</title>
+
+  <!-- meta-refresh как основной механизм -->
+  <meta http-equiv="refresh" content="0; url=https://t.me/TELEGRAM_USERNAME">
+
+  <!-- JS fallback (на случай, если meta не сработает) -->
+  <script>
+    (function(){
+      var url = "https://t.me/stroki_mezhdu";
+      // Попытаться перейти через JS
+      try { window.location.replace(url); } catch(e) { }
+    })();
+  </script>
+</head>
+<body>
+  <p>Если перенаправление не сработало автоматически, нажмите <a href="https://t.me/TELEGRAM_USERNAME">сюда</a>.</p>
+</body>
+</html>
